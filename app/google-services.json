@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "778285013356",
+    "firebase_url": "https://detection-intrusion-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "detection-intrusion",
+    "storage_bucket": "detection-intrusion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778285013356:android:b7ed36ca100ecac621bb49",
+        "android_client_info": {
+          "package_name": "com.example.appdetection"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnW0Mhx9ht6nNOE8k0UCvHbVFysHVpu0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778285013356:android:474050a04e90dfff21bb49",
+        "android_client_info": {
+          "package_name": "com.example.detectionclient"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnW0Mhx9ht6nNOE8k0UCvHbVFysHVpu0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778285013356:android:5c7bf67e5bf4738821bb49",
+        "android_client_info": {
+          "package_name": "com.example.intrusion_detection_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnW0Mhx9ht6nNOE8k0UCvHbVFysHVpu0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
